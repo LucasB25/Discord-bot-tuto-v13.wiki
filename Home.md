@@ -1,0 +1,1 @@
+voici mes codes venant de mes vidéo tutoriels de comment code un bot Discord.
